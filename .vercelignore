@@ -1,0 +1,7 @@
+.env
+.git
+node_modules
+tests
+storage/logs
+storage/framework
+.phpunit.result.cache
